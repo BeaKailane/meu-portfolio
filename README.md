@@ -1,6 +1,6 @@
-# Portfólio — Beatriz
+# Portfólio 
 
-Portfólio pessoal (somente frontend), construído com React + Vite + Tailwind CSS.
+Portfólio pessoal - construído com React + Vite + Tailwind CSS.
 
 ## Como rodar
 
@@ -29,7 +29,7 @@ src/data/profile.js
 ```
 
 Edite ali para trocar nome, e-mail, links de GitHub/LinkedIn e a lista de
-projetos — não é necessário mexer nos componentes.
+projetos, não é necessário mexer nos componentes.
 
 ## Estrutura
 
